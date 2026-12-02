@@ -43,6 +43,7 @@ for (const fileName of [
   'hero-portrait.svg',
   'llms.txt',
   'robots.txt',
+  'CNAME',
 ]) {
   const from = path.join(distDir, fileName);
   if (fs.existsSync(from)) {

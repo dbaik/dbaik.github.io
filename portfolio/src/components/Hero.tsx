@@ -2,13 +2,17 @@ import { useEffect, useRef, useState } from 'react';
 import { ArrowDown, ArrowRight } from 'lucide-react';
 import { PERSONAL_INFO } from '../data/portfolioData';
 import AsciiArtCanvas from './AsciiArtCanvas';
+import FilmGrain from './FilmGrain';
+import FilmGrainCss from './FilmGrainCss';
 import HeroVisualGrid from './HeroVisualGrid';
+import { getGrainMode, type GrainMode } from '../utils/grainMode';
 import { scrollToSection } from '../utils/scroll';
 
 export default function Hero() {
   const heroRef = useRef<HTMLElement | null>(null);
   const portraitRef = useRef<HTMLDivElement | null>(null);
   const [isDesktop, setIsDesktop] = useState(false);
+  const [grainMode] = useState<GrainMode>(() => getGrainMode());
 
   useEffect(() => {
     const mql = window.matchMedia('(min-width: 1024px)');
@@ -116,6 +120,8 @@ export default function Hero() {
       </div>
 
       <HeroVisualGrid containerRef={heroRef} />
+      {grainMode === 'canvas' ? <FilmGrain /> : null}
+      {grainMode === 'css' ? <FilmGrainCss /> : null}
 
       <div className="relative z-10 mx-auto w-full max-w-7xl">
         <div className="grid grid-cols-1 items-center gap-8 lg:grid-cols-12 lg:gap-10">
