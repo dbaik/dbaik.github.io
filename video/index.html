@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dmitry Bashkatov — AI Video & Animation Director</title>
+  <meta name="description" content="Independent Commercial AI Video & Animation Director. High-impact commercial films, character-driven advertising and product films without traditional production overhead.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800;900&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body class="bg-brand-bg text-brand-text font-sans antialiased selection:bg-white/20 selection:text-white">
+
+  <!-- Minimal Cursor (Desktop only) -->
+  <div id="cursor-dot" class="cursor-dot"></div>
+  <div id="cursor-ring" class="cursor-ring"></div>
+
+  <!-- ─── HEADER ─── -->
+  <header class="fixed top-0 left-0 w-full z-50 px-6 md:px-12 py-4 flex items-center justify-between nav-header">
+    <div class="flex items-center space-x-3">
+      <a href="#" class="font-sans text-sm font-semibold tracking-tight text-white hover:text-white/70 transition-colors uppercase">
+        Dmitry Bashkatov
+      </a>
+      <span class="text-white/20 text-xs hidden sm:inline">/</span>
+      <span class="text-xs font-mono text-brand-muted hidden sm:inline">AI Video & Animation Director</span>
+    </div>
+
+    <nav class="hidden md:flex items-center space-x-8 text-xs font-medium text-brand-muted">
+      <a href="#work" class="hover:text-white transition-colors">Work</a>
+      <a href="#craft" class="hover:text-white transition-colors">Process</a>
+      <a href="#services" class="hover:text-white transition-colors">Services</a>
+      <button class="open-contact-btn text-white hover:text-white/70 border-b border-white/30 hover:border-white pb-0.5 transition-colors cursor-pointer">
+        Discuss a Project ↗
+      </button>
+    </nav>
+
+    <!-- Mobile Menu Trigger -->
+    <button id="mobile-menu-btn" class="md:hidden text-xs text-white/80 p-1 cursor-pointer" aria-label="Toggle Menu">
+      Menu
+    </button>
+  </header>
+
+  <!-- Mobile Navigation Overlay -->
+  <div id="mobile-nav" class="fixed inset-0 z-40 bg-brand-bg/98 backdrop-blur-xl flex flex-col justify-between p-8 pt-24 opacity-0 pointer-events-none transition-opacity duration-300">
+    <div class="space-y-6">
+      <p class="label-clean text-brand-muted">Navigation</p>
+      <div class="flex flex-col space-y-5">
+        <a href="#work" class="title-display text-3xl text-white mobile-nav-link">Work</a>
+        <a href="#craft" class="title-display text-3xl text-white mobile-nav-link">Process</a>
+        <a href="#services" class="title-display text-3xl text-white mobile-nav-link">Services</a>
+      </div>
+    </div>
+    <div class="pt-8 border-t border-white/10 space-y-4">
+      <button class="open-contact-btn w-full py-3.5 bg-white text-brand-bg font-semibold text-xs tracking-wider uppercase mobile-nav-link">
+        Discuss a Project ↗
+      </button>
+      <p class="text-xs text-brand-muted text-center">Commercial AI Video & Animation Director</p>
+    </div>
+  </div>
+
+  <main class="relative z-10 w-full">
+
+    <!-- ══════════════════════════════════════════════════════════════════════════
+         ACT 1: THE TITLE SEQUENCE (HERO) — ONE UNFORGETTABLE GESTURE
+         ══════════════════════════════════════════════════════════════════════════ -->
+    <section id="hero" class="relative min-h-[92vh] pt-20 md:pt-24 pb-12 md:pb-16 px-6 md:px-12 lg:px-16 flex flex-col justify-between">
+      
+      <!-- Top Role Attribution (Single clean line) -->
+      <div class="max-w-[1600px] mx-auto w-full mb-3 md:mb-4">
+        <p class="text-[11px] sm:text-xs font-mono uppercase tracking-[0.14em] sm:tracking-[0.2em] text-brand-muted">
+          COMMERCIAL AI FILM & ANIMATION DIRECTION
+        </p>
+      </div>
+
+      <!-- Monumental Headline Lockup (Art-directed line breaks in Outfit) -->
+      <div class="max-w-[1600px] mx-auto w-full mb-5 md:mb-6">
+        <h1 class="title-display text-3xl sm:text-5xl md:text-6xl lg:text-[4rem] xl:text-[4.75rem] text-white">
+          Commercial films without<br class="hidden sm:inline"> traditional production overhead.
+        </h1>
+      </div>
+
+      <!-- Hero Showreel Surface + Narrative (Showreel visible in first 1440x900 viewport) -->
+      <div class="max-w-[1600px] mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-12 items-end">
+        
+        <!-- Expansive Showreel Media Surface -->
+        <div class="lg:col-span-8 xl:col-span-9 relative">
+          <div class="film-surface aspect-[16/9] w-full bg-[#08080C] relative flex items-center justify-center group overflow-hidden">
+            <!-- Minimal Confident Editorial Placeholder Surface underneath -->
+            <div class="absolute inset-0 flex flex-col items-center justify-center text-center p-6 select-none pointer-events-none z-0">
+              <p class="font-sans text-xs uppercase tracking-[0.25em] text-white/50 font-medium">FEATURED WORK</p>
+              <p class="text-xs text-brand-muted font-mono tracking-wide pt-2">Commercial Film / AI Production / Animation</p>
+            </div>
+
+            <!-- Real Video Player (ready for showreel.mp4 and poster) -->
+            <video
+              id="hero-video"
+              src="./assets/videos/showreel.mp4"
+              muted
+              loop
+              playsinline
+              preload="metadata"
+              class="w-full h-full object-cover relative z-10 opacity-0 transition-opacity duration-700"
+            ></video>
+
+            <!-- Clean Sound Button (hidden unless video is loaded/playing) -->
+            <button id="hero-sound-btn" class="hidden absolute bottom-4 right-4 z-20 px-3 py-1.5 bg-black/60 hover:bg-white hover:text-brand-bg text-white text-[11px] font-mono tracking-wider transition-colors flex items-center gap-1.5 cursor-pointer">
+              <span id="sound-icon">🔇</span>
+              <span id="sound-text">Sound</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Supporting Copy & Primary Actions -->
+        <div class="lg:col-span-4 xl:col-span-3 space-y-5 lg:pl-2">
+          <p class="text-brand-subtle text-sm md:text-base leading-relaxed">
+            I create cinematic advertising, product films and branded content using AI, animation and 3D — from concept and visual direction to final delivery.
+          </p>
+
+          <div class="pt-1 flex flex-col sm:flex-row lg:flex-col items-stretch gap-3">
+            <a href="#work" class="px-5 py-3 bg-white text-brand-bg font-sans text-xs font-semibold tracking-wide uppercase hover:bg-white/80 transition-colors text-center whitespace-nowrap">
+              View Selected Work ↓
+            </a>
+            <button class="open-contact-btn px-5 py-3 border border-white/20 text-white font-sans text-xs font-semibold tracking-wide uppercase hover:border-white transition-colors text-center cursor-pointer whitespace-nowrap">
+              Discuss a Project ↗
+            </button>
+          </div>
+
+          <p class="text-[11px] font-mono text-brand-muted tracking-tight pt-1">
+            Independent director. Direct collaboration from concept to final delivery.
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════════════════════════════
+         DIFFERENTIATION STRIP: WHY WORK DIRECT WITH DMITRY
+         ══════════════════════════════════════════════════════════════════════════ -->
+    <section class="relative py-14 lg:py-20 px-6 md:px-12 lg:px-16 border-t border-white/6 bg-white/[0.01]">
+      <div class="max-w-[1600px] mx-auto space-y-10">
+        <div class="space-y-2 max-w-3xl">
+          <p class="label-clean">The Advantage</p>
+          <h2 class="title-editorial text-2xl sm:text-3xl lg:text-4xl text-white">
+            AI speed. Production discipline. Directorial control.
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 lg:gap-12 border-t border-white/6 pt-8">
+          <div class="space-y-2.5">
+            <p class="text-xs font-mono text-brand-muted uppercase">01 / Lead</p>
+            <h3 class="title-editorial text-xl text-white">One Creative Lead</h3>
+            <p class="text-brand-subtle text-sm leading-relaxed">
+              Work directly with the person developing and directing the film, from first concept through final delivery.
+            </p>
+          </div>
+
+          <div class="space-y-2.5">
+            <p class="text-xs font-mono text-brand-muted uppercase">02 / System</p>
+            <h3 class="title-editorial text-xl text-white">Controlled Visual Development</h3>
+            <p class="text-brand-subtle text-sm leading-relaxed">
+              AI is used as an ideation and production accelerator under strict directorial control — with locked character designs, art direction and editorial intent.
+            </p>
+          </div>
+
+          <div class="space-y-2.5">
+            <p class="text-xs font-mono text-brand-muted uppercase">03 / Formats</p>
+            <h3 class="title-editorial text-xl text-white">Built for Campaigns</h3>
+            <p class="text-brand-subtle text-sm leading-relaxed">
+              Every project is engineered for real multi-platform distribution: 16:9 hero cuts, 9:16 vertical short-form, cutdowns and key campaign assets.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════════════════════════════
+         ACT 2: SELECTED WORK (CURATED REEL)
+         ══════════════════════════════════════════════════════════════════════════ -->
+    <section id="work" class="relative py-20 lg:py-28 px-6 md:px-12 lg:px-16 border-t border-white/6">
+      <div class="max-w-[1600px] mx-auto space-y-16 lg:space-y-20">
+
+        <!-- Section Lead -->
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 pb-6 border-b border-white/6">
+          <div class="space-y-2 max-w-2xl">
+            <p class="label-clean">Selected Work</p>
+            <h2 class="title-editorial text-3xl sm:text-4xl lg:text-5xl text-white">
+              Commercial ideas built around real brand and product challenges.
+            </h2>
+            <p class="text-brand-subtle text-sm md:text-base leading-relaxed pt-1">
+              Self-initiated commercial concepts across advertising, product launches, branded characters and social campaigns.
+            </p>
+          </div>
+          <div class="text-xs font-mono text-brand-muted">
+            6 Curated Spec Concepts
+          </div>
+        </div>
+
+        <!-- Curated Editorial Sequence Container (Populated dynamically) -->
+        <div id="films-sequence" class="space-y-16 lg:space-y-24">
+          <!-- Dynamically structured into Scene 1 (Hero Film), Scene 2 (Double Feature), Scene 3 (Full Horizon), Scene 4 (Double Feature) -->
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════════════════════════════
+         ACT 3: DIRECTORIAL CRAFT (HOW I WORK)
+         ══════════════════════════════════════════════════════════════════════════ -->
+    <section id="craft" class="relative py-20 lg:py-28 px-6 md:px-12 lg:px-16 border-t border-white/6">
+      <div class="max-w-[1600px] mx-auto space-y-14 lg:space-y-16">
+
+        <!-- Section Lead -->
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 pb-6 border-b border-white/6">
+          <div class="space-y-2 max-w-2xl">
+            <p class="label-clean">How I Work</p>
+            <h2 class="title-editorial text-3xl sm:text-4xl lg:text-5xl text-white">
+              The production method changes. The direction stays controlled.
+            </h2>
+            <p class="text-brand-subtle text-sm md:text-base leading-relaxed pt-1">
+              Each project starts with the commercial idea — then I build the right production approach around it using AI, animation, 3D and post-production where they add value.
+            </p>
+          </div>
+          <div class="text-xs font-mono text-brand-muted">
+            Commercial Brief ➔ Final Delivery
+          </div>
+        </div>
+
+        <!-- 4 Monolithic Process Pillars (No stock comparison, pure directorial pillars) -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-10">
+          
+          <div class="space-y-2.5">
+            <p class="label-clean text-brand-muted">01 / Concept & Script</p>
+            <h3 class="title-editorial text-xl sm:text-2xl text-white">Commercial Hook</h3>
+            <p class="text-brand-subtle text-sm leading-relaxed">
+              We define the commercial objective, core audience hook, narrative beat sheet and visual premise before touching any production software.
+            </p>
+          </div>
+
+          <div class="space-y-2.5">
+            <p class="label-clean text-brand-muted">02 / Visual Development</p>
+            <h3 class="title-editorial text-xl sm:text-2xl text-white">Look & Consistency</h3>
+            <p class="text-brand-subtle text-sm leading-relaxed">
+              Look development, style frames, character consistency sheets and lighting studies to lock the visual world before full-scale production.
+            </p>
+          </div>
+
+          <div class="space-y-2.5">
+            <p class="label-clean text-brand-muted">03 / Hybrid Production</p>
+            <h3 class="title-editorial text-xl sm:text-2xl text-white">Tailored Execution</h3>
+            <p class="text-brand-subtle text-sm leading-relaxed">
+              AI generation, animation, 3D and editing are combined according to the needs of each shot.
+            </p>
+          </div>
+
+          <div class="space-y-2.5">
+            <p class="label-clean text-brand-muted">04 / Delivery & Cutdowns</p>
+            <h3 class="title-editorial text-xl sm:text-2xl text-white">Campaign Mastering</h3>
+            <p class="text-brand-subtle text-sm leading-relaxed">
+              Final edit, sound, typography, grading and platform-specific versions prepared for campaign use.
+            </p>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════════════════════════════
+         ACT 4: SERVICES (COLLABORATION)
+         ══════════════════════════════════════════════════════════════════════════ -->
+    <section id="services" class="relative py-20 lg:py-28 px-6 md:px-12 lg:px-16 border-t border-white/6">
+      <div class="max-w-[1600px] mx-auto space-y-14">
+
+        <!-- Section Lead -->
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 pb-6 border-b border-white/6">
+          <div class="space-y-2 max-w-2xl">
+            <p class="label-clean">Services</p>
+            <h2 class="title-editorial text-3xl sm:text-4xl lg:text-5xl text-white">
+              Three ways we can work together
+            </h2>
+            <p class="text-brand-subtle text-sm md:text-base leading-relaxed pt-1">
+              From end-to-end commercial production to specialized animation or social campaigns. Scope and timeline are tailored to specific campaign goals.
+            </p>
+          </div>
+          <div class="text-xs font-mono text-brand-muted">
+            Production Formats
+          </div>
+        </div>
+
+        <!-- Clean Typographic Roster -->
+        <div class="space-y-0">
+          
+          <!-- Roster Entry 01: Commercial AI Films -->
+          <div class="roster-entry py-8 lg:py-12 px-2 cursor-pointer group" data-format="campaign">
+            <div class="flex items-center justify-between">
+              <h3 class="title-display text-3xl sm:text-4xl lg:text-5xl text-white group-hover:text-white/70 transition-colors">
+                Commercial AI Films
+              </h3>
+              <span class="text-xs font-mono text-brand-muted group-hover:text-white transition-colors">Expand ↓</span>
+            </div>
+            
+            <div class="roster-body mt-6 pt-4 border-t border-white/6 grid grid-cols-1 lg:grid-cols-12 gap-6 text-sm">
+              <p class="lg:col-span-6 text-brand-subtle leading-relaxed">
+                High-impact commercial films for brand campaigns, product launches and digital hero placements. Combining generative video, 3D and cinematic post-production.
+              </p>
+              <div class="lg:col-span-4 space-y-1 text-brand-muted font-mono text-xs">
+                <div>• Concept, treatment & script</div>
+                <div>• Full visual direction & scene generation</div>
+                <div>• Multi-format campaign delivery (16:9, 9:16)</div>
+              </div>
+              <div class="lg:col-span-2 flex lg:justify-end items-center">
+                <button class="open-contact-btn text-xs font-mono text-white border-b border-white/40 hover:border-white pb-0.5 transition-colors">
+                  Discuss a Film ↗
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Roster Entry 02: 3D & Character Animation -->
+          <div class="roster-entry py-8 lg:py-12 px-2 cursor-pointer group" data-format="character">
+            <div class="flex items-center justify-between">
+              <h3 class="title-display text-3xl sm:text-4xl lg:text-5xl text-white group-hover:text-white/70 transition-colors">
+                3D & Character Animation
+              </h3>
+              <span class="text-xs font-mono text-brand-muted group-hover:text-white transition-colors">Expand ↓</span>
+            </div>
+            
+            <div class="roster-body mt-6 pt-4 border-t border-white/6 grid grid-cols-1 lg:grid-cols-12 gap-6 text-sm">
+              <p class="lg:col-span-6 text-brand-subtle leading-relaxed">
+                Stylized 3D character design, animated brand mascots and explainer worlds that build lasting emotional brand equity across social touchpoints.
+              </p>
+              <div class="lg:col-span-4 space-y-1 text-brand-muted font-mono text-xs">
+                <div>• Character design & consistency sheets</div>
+                <div>• Episodic social series & mascot content</div>
+                <div>• Marketing stills & design asset library</div>
+              </div>
+              <div class="lg:col-span-2 flex lg:justify-end items-center">
+                <button class="open-contact-btn text-xs font-mono text-white border-b border-white/40 hover:border-white pb-0.5 transition-colors">
+                  Discuss Animation ↗
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Roster Entry 03: Social Campaign Content -->
+          <div class="roster-entry py-8 lg:py-12 px-2 cursor-pointer group" data-format="story">
+            <div class="flex items-center justify-between">
+              <h3 class="title-display text-3xl sm:text-4xl lg:text-5xl text-white group-hover:text-white/70 transition-colors">
+                Social Campaign Content
+              </h3>
+              <span class="text-xs font-mono text-brand-muted group-hover:text-white transition-colors">Expand ↓</span>
+            </div>
+            
+            <div class="roster-body mt-6 pt-4 border-t border-white/6 grid grid-cols-1 lg:grid-cols-12 gap-6 text-sm">
+              <p class="lg:col-span-6 text-brand-subtle leading-relaxed">
+                High-velocity, concept-driven video content designed for paid social feeds, TikTok, Reels and YouTube Shorts with scroll-stopping first-frame hooks.
+              </p>
+              <div class="lg:col-span-4 space-y-1 text-brand-muted font-mono text-xs">
+                <div>• Hook-first creative testing packages</div>
+                <div>• Native 9:16 vertical cinematography</div>
+                <div>• Rapid iteration & variant delivery</div>
+              </div>
+              <div class="lg:col-span-2 flex lg:justify-end items-center">
+                <button class="open-contact-btn text-xs font-mono text-white border-b border-white/40 hover:border-white pb-0.5 transition-colors">
+                  Discuss Social Content ↗
+                </button>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════════════════════════════
+         DIRECTOR IDENTITY & LEADERSHIP
+         ══════════════════════════════════════════════════════════════════════════ -->
+    <section id="director" class="relative py-20 lg:py-28 px-6 md:px-12 lg:px-16 border-t border-white/6 bg-white/[0.015]">
+      <div class="max-w-[1600px] mx-auto">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-center">
+          
+          <div class="lg:col-span-4 space-y-3">
+            <p class="label-clean">Director</p>
+            <h2 class="title-display text-4xl sm:text-5xl text-white">
+              Dmitry Bashkatov
+            </h2>
+            <p class="text-xs font-mono uppercase tracking-wider text-brand-muted">
+              Independent Commercial AI Video & Animation Director
+            </p>
+          </div>
+
+          <div class="lg:col-span-8 space-y-6 lg:border-l lg:border-white/8 lg:pl-12">
+            <p class="text-brand-subtle text-base sm:text-lg leading-relaxed font-light">
+              I work directly with founders, brand directors and creative agencies who need cinematic visual advertising without the timelines, overhead and bureaucracy of traditional production companies.
+            </p>
+            <p class="text-brand-subtle text-base sm:text-lg leading-relaxed font-light">
+              Every project is led personally — from the initial commercial brief to final multi-format delivery. Production tools are chosen around the idea, never the other way around.
+            </p>
+            <div class="pt-2 flex items-center gap-3 text-xs font-mono text-brand-muted">
+              <span class="inline-block w-2 h-2 rounded-full bg-emerald-500/80"></span>
+              <span>Available for selected commercial projects</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════════════════════════════
+         ACT 5: DIRECT CONTACT (THE FINALE)
+         ══════════════════════════════════════════════════════════════════════════ -->
+    <section id="contact" class="relative py-20 lg:py-28 px-6 md:px-12 lg:px-16 border-t border-white/6">
+      <div class="max-w-[1600px] mx-auto space-y-12">
+        
+        <!-- Role Attribution & Closing Statement -->
+        <div class="space-y-4 max-w-4xl">
+          <div class="flex flex-wrap items-center gap-x-2.5 gap-y-1 text-xs font-mono text-brand-muted">
+            <span class="text-white font-medium uppercase">Dmitry Bashkatov</span>
+            <span class="text-white/20">/</span>
+            <span>Direct contact • Available for selected commercial projects</span>
+          </div>
+          <h2 class="title-display text-4xl sm:text-6xl md:text-7xl lg:text-8xl text-white">
+            HAVE A PROJECT IN MIND?
+          </h2>
+          <p class="text-brand-subtle text-base sm:text-lg max-w-xl leading-relaxed pt-2">
+            Send the brief. I’ll review the scope personally and reply within one business day.
+          </p>
+        </div>
+
+        <!-- Integrated Monolithic Input Form -->
+        <form id="contact-form" class="space-y-8 max-w-3xl pt-2">
+          
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div class="space-y-2">
+              <label for="contact-brand" class="text-xs font-mono text-brand-muted uppercase">01 / Brand or website</label>
+              <input
+                type="text"
+                id="contact-brand"
+                placeholder="Brand name or link..."
+                class="w-full bg-transparent border-b border-white/20 focus:border-white py-3 text-white text-base focus:outline-none transition-colors placeholder-white/20"
+              >
+            </div>
+
+            <div class="space-y-2">
+              <label for="contact-scope" class="text-xs font-mono text-brand-muted uppercase">02 / What are you looking to create?</label>
+              <input
+                type="text"
+                id="contact-scope"
+                placeholder="Commercial film, 3D animation, social campaign..."
+                class="w-full bg-transparent border-b border-white/20 focus:border-white py-3 text-white text-base focus:outline-none transition-colors placeholder-white/20"
+              >
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div class="space-y-2">
+              <label for="contact-timeline" class="text-xs font-mono text-brand-muted uppercase">03 / Project timeline</label>
+              <input
+                type="text"
+                id="contact-timeline"
+                placeholder="e.g. Next month, flexible..."
+                class="w-full bg-transparent border-b border-white/20 focus:border-white py-3 text-white text-base focus:outline-none transition-colors placeholder-white/20"
+              >
+            </div>
+
+            <div class="space-y-2">
+              <label for="contact-handle" class="text-xs font-mono text-brand-muted uppercase">04 / Email, Telegram or WhatsApp</label>
+              <input
+                type="text"
+                id="contact-handle"
+                required
+                placeholder="@username, email or phone..."
+                class="w-full bg-transparent border-b border-white/20 focus:border-white py-3 text-white text-base focus:outline-none transition-colors placeholder-white/20"
+              >
+            </div>
+          </div>
+
+          <div class="pt-4 flex flex-col sm:flex-row items-stretch sm:items-center gap-6">
+            <button type="submit" class="px-8 py-3.5 bg-white text-brand-bg font-sans text-xs font-semibold tracking-wide uppercase hover:bg-white/80 transition-colors cursor-pointer text-center whitespace-nowrap">
+              DISCUSS A PROJECT ➔
+            </button>
+            <span class="text-xs font-mono text-brand-muted">
+              Direct collaboration with Dmitry Bashkatov • Response within one business day
+            </span>
+          </div>
+
+        </form>
+
+        <!-- Success Confirmation -->
+        <div id="contact-success" class="hidden py-8 space-y-2">
+          <h3 class="title-display text-3xl text-white">Inquiry received.</h3>
+          <p class="text-sm text-brand-muted max-w-sm">I will review your project and get back to you with a preliminary creative concept within one business day.</p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-10 border-t border-white/6 px-6 md:px-12">
+      <div class="max-w-[1600px] mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-xs font-mono text-brand-muted">
+        <div class="flex flex-wrap items-center justify-center sm:justify-start gap-x-2 gap-y-1 text-center sm:text-left">
+          <span class="text-white font-medium uppercase">Dmitry Bashkatov</span>
+          <span class="hidden sm:inline text-white/20">•</span>
+          <span class="block sm:inline">Commercial AI Video & Animation Director</span>
+        </div>
+        <div class="flex items-center space-x-6">
+          <button class="open-contact-btn hover:text-white transition-colors cursor-pointer">Discuss a Project ↗</button>
+          <a href="#hero" class="hover:text-white transition-colors">Back to Top ↑</a>
+        </div>
+      </div>
+    </footer>
+
+  </main>
+
+  <!-- ══════════════════════════════════════════════════════════════════════════
+       CASE STUDY DRAWER
+       ══════════════════════════════════════════════════════════════════════════ -->
+  <div id="case-drawer" class="fixed inset-0 z-[100] drawer-backdrop bg-black/85 backdrop-blur-md flex justify-end overflow-hidden" role="dialog" aria-modal="true">
+    <div class="drawer-panel w-full max-w-2xl h-full bg-[#08080A] border-l border-white/8 overflow-y-auto">
+
+      <!-- Drawer Header Bar -->
+      <div class="sticky top-0 z-10 flex items-center justify-between p-6 bg-[#08080A]/95 backdrop-blur border-b border-white/6">
+        <span id="drawer-type" class="text-xs font-mono uppercase text-brand-muted">Case Study</span>
+        <button id="close-drawer" class="text-xs font-mono text-white/60 hover:text-white transition-colors cursor-pointer p-1" aria-label="Close">
+          Close ✕
+        </button>
+      </div>
+
+      <div class="p-6 md:p-10 space-y-8">
+        
+        <!-- Media Frame -->
+        <div class="film-surface aspect-video w-full bg-[#08080C] relative flex items-center justify-center">
+          <img id="drawer-cover" src="" alt="" class="w-full h-full object-cover">
+        </div>
+
+        <!-- Film Metadata -->
+        <div class="space-y-2">
+          <h2 id="drawer-title" class="title-display text-3xl sm:text-4xl text-white"></h2>
+          <p id="drawer-creative-title" class="text-xs font-mono text-white/50"></p>
+          <p id="drawer-brand" class="text-brand-subtle text-sm"></p>
+          <p id="drawer-status" class="text-xs font-mono text-brand-muted uppercase pt-1"></p>
+        </div>
+
+        <!-- Markdown Structured Sections -->
+        <div id="drawer-sections" class="space-y-6 text-sm text-brand-subtle leading-relaxed">
+          <!-- Populated by JS -->
+        </div>
+
+        <!-- Tags -->
+        <div id="drawer-tags" class="flex flex-wrap gap-2 pt-4 border-t border-white/6">
+          <!-- Populated by JS -->
+        </div>
+
+        <!-- Drawer Action -->
+        <div class="pt-6 border-t border-white/6 flex flex-col sm:flex-row items-center justify-between gap-4">
+          <div>
+            <p class="text-white text-xs font-medium">Interested in a similar film for your brand?</p>
+            <p class="text-brand-muted text-xs">Let's develop a bespoke concept for your brand.</p>
+          </div>
+          <button class="open-contact-btn px-6 py-2.5 bg-white text-brand-bg font-sans text-xs font-semibold uppercase hover:bg-white/80 transition-colors cursor-pointer">
+            Discuss a Similar Project ↗
+          </button>
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════════════════════════════════════════════════
+       MINIMALIST INQUIRY MODAL
+       ══════════════════════════════════════════════════════════════════════════ -->
+  <div id="contact-modal" class="fixed inset-0 z-[110] modal-backdrop bg-black/90 backdrop-blur-md flex items-center justify-center p-4" role="dialog" aria-modal="true">
+    <div class="modal-content w-full max-w-lg bg-[#08080B] border border-white/10 p-8 relative">
+      <button id="close-modal" class="absolute top-6 right-6 text-xs font-mono text-white/50 hover:text-white cursor-pointer" aria-label="Close">
+        ✕
+      </button>
+
+      <div class="space-y-2 mb-6">
+        <p class="text-xs font-mono uppercase text-brand-muted">Direct Inquiry</p>
+        <h3 class="title-display text-2xl text-white">Discuss a Project</h3>
+        <p class="text-xs text-brand-muted">Describe your project — I will review the scope and reply within one business day.</p>
+      </div>
+
+      <form id="modal-form" class="space-y-5">
+        <div class="space-y-1">
+          <label class="text-xs font-mono text-brand-muted uppercase">Brand or website</label>
+          <input type="text" placeholder="Brand name or link..." class="w-full bg-transparent border-b border-white/20 focus:border-white py-2 text-white text-sm focus:outline-none transition-colors placeholder-white/20">
+        </div>
+        <div class="space-y-1">
+          <label class="text-xs font-mono text-brand-muted uppercase">What are you looking to create?</label>
+          <input type="text" placeholder="Commercial film, 3D animation, social campaign..." class="w-full bg-transparent border-b border-white/20 focus:border-white py-2 text-white text-sm focus:outline-none transition-colors placeholder-white/20">
+        </div>
+        <div class="space-y-1">
+          <label class="text-xs font-mono text-brand-muted uppercase">Project timeline</label>
+          <input type="text" placeholder="e.g. Next month, flexible..." class="w-full bg-transparent border-b border-white/20 focus:border-white py-2 text-white text-sm focus:outline-none transition-colors placeholder-white/20">
+        </div>
+        <div class="space-y-1">
+          <label class="text-xs font-mono text-brand-muted uppercase">Email, Telegram or WhatsApp</label>
+          <input type="text" id="modal-contact" required placeholder="@username, email or phone..." class="w-full bg-transparent border-b border-white/20 focus:border-white py-2 text-white text-sm focus:outline-none transition-colors placeholder-white/20">
+        </div>
+        <button type="submit" class="w-full py-3.5 bg-white text-brand-bg font-sans text-xs font-semibold tracking-wide uppercase hover:bg-white/80 transition-colors cursor-pointer mt-2">
+          Discuss a Project ➔
+        </button>
+      </form>
+
+      <div id="modal-success" class="hidden text-center py-6 space-y-2">
+        <h4 class="title-display text-2xl text-white">Inquiry received.</h4>
+        <p class="text-xs text-brand-muted">I will review your project and get back to you within one business day.</p>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,244 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-bg: #050507;
+  --color-brand-surface: #09090C;
+  --color-brand-surface-light: #111116;
+  --color-brand-border: rgba(255, 255, 255, 0.07);
+  --color-brand-border-hover: rgba(255, 255, 255, 0.22);
+  --color-brand-text: #EBEBEF;
+  --color-brand-muted: #8E8E9A;
+  --color-brand-subtle: #B0B0BE;
+  --color-brand-accent: #FF5520;
+  --font-display: 'Outfit', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}
+
+/* Base canvas */
+html {
+  scroll-behavior: smooth;
+  background-color: var(--color-brand-bg);
+  color: var(--color-brand-text);
+  overflow-x: hidden;
+  letter-spacing: -0.012em;
+}
+
+body {
+  overflow-x: hidden;
+  background-color: var(--color-brand-bg);
+  position: relative;
+  transition: background-color 0.8s ease;
+}
+
+/* Dynamic Ambient Tint from active film */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(circle at var(--ambient-x, 50%) var(--ambient-y, 40%), var(--ambient-glow, rgba(255, 85, 32, 0.03)) 0%, transparent 70%);
+  z-index: 1;
+  transition: background 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 3px; }
+::-webkit-scrollbar-track { background: var(--color-brand-bg); }
+::-webkit-scrollbar-thumb { background: rgba(255, 255, 255, 0.12); }
+::-webkit-scrollbar-thumb:hover { background: rgba(255, 255, 255, 0.25); }
+
+/* ── Typography with Real Character ── */
+.title-display {
+  font-family: var(--font-display);
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  line-height: 0.95;
+}
+
+.title-editorial {
+  font-family: var(--font-display);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.05;
+}
+
+.label-clean {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--color-brand-muted);
+}
+
+/* ── Film Surface (Pure, Naked Footage — Zero HUD Clutter) ── */
+.film-surface {
+  position: relative;
+  overflow: hidden;
+  background-color: #08080B;
+  cursor: pointer;
+  transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.film-surface video,
+.film-surface img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.9s cubic-bezier(0.16, 1, 0.3, 1), filter 0.6s ease;
+}
+
+.film-surface:hover video,
+.film-surface:hover img {
+  transform: scale(1.025);
+}
+
+/* ── Craft Exhibition (Quiet Comparative Split) ── */
+.craft-stage {
+  position: relative;
+  overflow: hidden;
+  background: #08080B;
+  user-select: none;
+  touch-action: pan-y;
+}
+
+.craft-divider-line {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 1px;
+  background: rgba(255, 255, 255, 0.5);
+  cursor: ew-resize;
+  z-index: 25;
+  touch-action: none;
+  transition: background-color 0.2s ease;
+}
+
+.craft-divider-line:hover,
+.craft-divider-line:active {
+  background: #FFFFFF;
+}
+
+/* ── Typographic Collaboration Roster ── */
+.roster-entry {
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  transition: border-color 0.3s ease, background-color 0.3s ease;
+}
+.roster-entry:last-child {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+.roster-entry:hover {
+  border-color: rgba(255, 255, 255, 0.25);
+  background-color: rgba(255, 255, 255, 0.01);
+}
+
+.roster-body {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.45s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.35s ease;
+  opacity: 0;
+}
+.roster-entry.active .roster-body {
+  max-height: 240px;
+  opacity: 1;
+}
+
+/* ── Navigation ── */
+.nav-header {
+  background: rgba(5, 5, 7, 0.85);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+/* ── Slide-over Case Drawer ── */
+.drawer-backdrop {
+  opacity: 0;
+  pointer-events: none;
+  overflow: hidden;
+  transition: opacity 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.drawer-backdrop.open {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.drawer-panel {
+  transform: translateX(100%);
+  transition: transform 0.45s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.drawer-backdrop.open .drawer-panel {
+  transform: translateX(0);
+}
+
+/* ── Clean Contact Modal ── */
+.modal-backdrop {
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.25s ease;
+}
+.modal-backdrop.open {
+  opacity: 1;
+  pointer-events: auto;
+}
+.modal-content {
+  transform: scale(0.98) translateY(8px);
+  transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.modal-backdrop.open .modal-content {
+  transform: scale(1) translateY(0);
+}
+
+/* ── Minimal Magnetic Dot (Desktop Only) ── */
+.cursor-dot {
+  width: 5px;
+  height: 5px;
+  background-color: #EBEBEF;
+  border-radius: 50%;
+  position: fixed;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  z-index: 9999;
+  mix-blend-mode: difference;
+}
+
+.cursor-ring {
+  width: 28px;
+  height: 28px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 50%;
+  position: fixed;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  z-index: 9998;
+  transition: width 0.25s ease, height 0.25s ease, border-color 0.2s ease;
+}
+
+.cursor-ring.active {
+  width: 44px;
+  height: 44px;
+  border-color: rgba(255, 255, 255, 0.6);
+}
+
+/* ── Reduced Motion ── */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  .film-surface:hover video,
+  .film-surface:hover img { transform: none; }
+}
+
+/* ── Touch / Mobile ── */
+@media (pointer: coarse), (max-width: 1024px) {
+  html { cursor: auto; }
+  .cursor-dot, .cursor-ring { display: none !important; }
+}
+
+@media (pointer: fine) {
+  html { cursor: none; }
+}

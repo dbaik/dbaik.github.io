@@ -1,0 +1,194 @@
+[
+  {
+    "title": "The Midnight Patty Heist",
+    "descriptive_title": "BiteCraft — Social Brand Film",
+    "brand": "BiteCraft Artisanal Burgers",
+    "client_name": "BiteCraft Artisanal Burgers",
+    "project_type": "Brand Character Film",
+    "status": "spec",
+    "status_label": "SPEC CONCEPT",
+    "role": "Creative Direction / 3D Character Design / Animation",
+    "cover_image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=800&q=80",
+    "cover_video": "./assets/videos/burger-case.mp4",
+    "poster": "",
+    "orientation": "horizontal",
+    "layout_variant": "panorama",
+    "accent_tone": "#FF5520",
+    "year": "2026",
+    "featured": true,
+    "order": 1,
+    "tags": [
+      "Food & Dining",
+      "3D Mascot",
+      "Short-Form"
+    ],
+    "sections": {
+      "challenge": "A craft burger chain needed to break through saturated fast-food social feeds where traditional product photography generated low engagement and immediate scroll-past.",
+      "creative_response": "We developed **Buster the Brioche Bun** — an expressive, tactile 3D character on a midnight heist through a stylized kitchen to rescue melting cheddar from the grill.",
+      "role": "Creative Direction, 3D Character Design, Animation, Sound Design.",
+      "deliverables": "- 9:16 hero film (28 sec)\n- 3 hook variations for social placement\n- Character style sheet and expression library\n- Soundtrack and sound design",
+      "outcome": "Self-initiated commercial concept developed to demonstrate the production approach. Not commissioned by the featured brand."
+    },
+    "slug": "1-burger-brand-commercial"
+  },
+  {
+    "title": "Captain Molar's Painless Adventure",
+    "descriptive_title": "SmileCraft — Dental Treatment Explainer",
+    "brand": "SmileCraft Modern Dental",
+    "client_name": "SmileCraft Modern Dental",
+    "project_type": "Healthcare Character Explainer",
+    "status": "spec",
+    "status_label": "SPEC CONCEPT",
+    "role": "Creative Direction / 3D Character Mascot / Animation",
+    "cover_image": "https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&w=800&q=80",
+    "cover_video": "./assets/videos/dental-case.mp4",
+    "poster": "",
+    "orientation": "vertical",
+    "layout_variant": "vertical_reel",
+    "accent_tone": "#3B82F6",
+    "year": "2026",
+    "featured": true,
+    "order": 2,
+    "tags": [
+      "Healthcare",
+      "Character Mascot",
+      "Explainer"
+    ],
+    "sections": {
+      "challenge": "A private dental clinic faced patient hesitation around procedures. Clinical tour videos looked sterile and intimidating, creating fear instead of trust.",
+      "creative_response": "We designed **Captain Molar** — a cape-wearing 3D character who transforms clinical anxiety into an intuitive, friendly animated narrative.",
+      "role": "Creative Direction, 3D Character Mascot, Animation, Sound Design.",
+      "deliverables": "- 9:16 social campaign film (34 sec)\n- 3 cutdown variations for targeted placements\n- Character asset library for clinic displays\n- Waiting room loop edit",
+      "outcome": "Self-initiated commercial concept developed to demonstrate the production approach. Not commissioned by the featured brand."
+    },
+    "slug": "2-dental-clinic-explainer"
+  },
+  {
+    "title": "The Chaos Office vs. Cloud Peace",
+    "descriptive_title": "FlowState — Workspace Platform Explainer",
+    "brand": "FlowState Workspace AI",
+    "client_name": "FlowState Workspace AI",
+    "project_type": "Product Explainer Film",
+    "status": "spec",
+    "status_label": "SPEC CONCEPT",
+    "role": "Creative Direction / 3D Isometric Animation / Narrative",
+    "cover_image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80",
+    "cover_video": "./assets/videos/saas-case.mp4",
+    "poster": "",
+    "orientation": "horizontal",
+    "layout_variant": "full_cinema",
+    "accent_tone": "#8B5CF6",
+    "year": "2026",
+    "featured": true,
+    "order": 3,
+    "tags": [
+      "B2B SaaS",
+      "Product Story",
+      "Explainer"
+    ],
+    "sections": {
+      "challenge": "A collaboration platform struggled with high homepage bounce rates. Screen recordings and technical feature lists failed to communicate value and clear user benefit.",
+      "creative_response": "We reimagined the modern office as a whimsical miniature dollhouse overrun by notification chaos — until an intelligent assistant restores clarity and order.",
+      "role": "Creative Direction, Isometric 3D World Design, Scriptwriting, Sound Design.",
+      "deliverables": "- 16:9 hero explainer (75 sec)\n- 30-second cutdown for paid social campaigns\n- Poster frames for landing page\n- Soundtrack and audio mix",
+      "outcome": "Self-initiated commercial concept developed to demonstrate the production approach. Not commissioned by the featured brand."
+    },
+    "slug": "3-saas-platform-explainer"
+  },
+  {
+    "title": "Barnaby's Backyard Detective Files",
+    "descriptive_title": "Pawsome — Brand Mascot Series",
+    "brand": "Pawsome Holistic Nutrition",
+    "client_name": "Pawsome Holistic Nutrition",
+    "project_type": "Brand Mascot Series",
+    "status": "spec",
+    "status_label": "SPEC CONCEPT",
+    "role": "Creative Direction / Character Design / Social Episodic Direction",
+    "cover_image": "https://images.unsplash.com/photo-1543466835-00a7907e9de1?auto=format&fit=crop&w=800&q=80",
+    "cover_video": "./assets/videos/pet-case.mp4",
+    "poster": "",
+    "orientation": "vertical",
+    "layout_variant": "vertical_reel",
+    "accent_tone": "#F59E0B",
+    "year": "2026",
+    "featured": true,
+    "order": 4,
+    "tags": [
+      "Brand Mascot",
+      "Episodic Content",
+      "Pet Care"
+    ],
+    "sections": {
+      "challenge": "An organic pet food brand needed to compete against legacy competitors without high-cost television budgets, requiring an endearing social-first brand character.",
+      "creative_response": "We developed **Barnaby** — an overly dramatic, floppy-eared golden retriever detective who investigates why ordinary kibble causes sluggish pets, leading viewers to Pawsome.",
+      "role": "Creative Direction, 3D Character Design, Episodic Scriptwriting, Sound Design.",
+      "deliverables": "- 5 × 9:16 episodic social films (22 sec each)\n- Character continuity guide and expression sheet\n- Paid-social hook cutdowns\n- Print-ready brand character renders",
+      "outcome": "Self-initiated commercial concept developed to demonstrate the production approach. Not commissioned by the featured brand."
+    },
+    "slug": "4-pet-brand-mascot-series"
+  },
+  {
+    "title": "Gravity Defiers: Zero-G Cloud Run",
+    "descriptive_title": "AeroKicks — Performance Footwear Spot",
+    "brand": "AeroKicks Footwear",
+    "client_name": "AeroKicks Footwear",
+    "project_type": "Product Commercial",
+    "status": "spec",
+    "status_label": "SPEC CONCEPT",
+    "role": "Creative Direction / 3D Product Animation / Motion Design",
+    "cover_image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80",
+    "cover_video": "./assets/videos/sneaker-case.mp4",
+    "poster": "",
+    "orientation": "square",
+    "layout_variant": "square_spot",
+    "accent_tone": "#06B6D4",
+    "year": "2026",
+    "featured": true,
+    "order": 5,
+    "tags": [
+      "E-Commerce",
+      "Product Commercial",
+      "Footwear"
+    ],
+    "sections": {
+      "challenge": "A DTC athletic brand needed to visualize footwear lightness and cushioning for social feeds without generic gym photography.",
+      "creative_response": "A surrealist floating visual world where the footwear moves across city rooftops, using dynamic motion and lighting to highlight mesh texture and cushioning feel.",
+      "role": "Creative Direction, 3D Product Animation, Editorial Cut, Sound Design.",
+      "deliverables": "- 1:1 square master ad (20 sec)\n- 9:16 vertical adaptation for Reels & TikTok\n- High-res product key visual stills for e-commerce\n- Soundtrack and audio mix",
+      "outcome": "Self-initiated commercial concept developed to demonstrate the production approach. Not commissioned by the featured brand."
+    },
+    "slug": "5-sneaker-ecommerce-ad"
+  },
+  {
+    "title": "The Whimsical Rooftop Gardens",
+    "descriptive_title": "Skyline Haven — Architectural Story Film",
+    "brand": "Skyline Haven Residences",
+    "client_name": "Skyline Haven Residences",
+    "project_type": "Architectural Story Film",
+    "status": "spec",
+    "status_label": "SPEC CONCEPT",
+    "role": "Creative Direction / 3D Scene Styling / Architectural Animation",
+    "cover_image": "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=800&q=80",
+    "cover_video": "./assets/videos/realestate-case.mp4",
+    "poster": "",
+    "orientation": "horizontal",
+    "layout_variant": "landscape_tour",
+    "accent_tone": "#10B981",
+    "year": "2026",
+    "featured": true,
+    "order": 6,
+    "tags": [
+      "Real Estate",
+      "Architecture",
+      "Cinematic"
+    ],
+    "sections": {
+      "challenge": "A residential developer needed to market off-plan properties before construction. Standard 3D fly-throughs felt cold and technical, failing to evoke emotional desire.",
+      "creative_response": "We transformed the complex into an intimate miniature living diorama — animated residents tending rooftop gardens and relaxing under golden hour lighting.",
+      "role": "Creative Direction, 3D Architectural Scene Styling, Tilt-Shift Animation, Sound Design.",
+      "deliverables": "- 16:9 cinematic tour film (90 sec)\n- 60-second social cutdown\n- High-res key frame architectural renders\n- Sound design and ambient audio mix",
+      "outcome": "Self-initiated commercial concept developed to demonstrate the production approach. Not commissioned by the featured brand."
+    },
+    "slug": "6-real-estate-miniature-tour"
+  }
+]
