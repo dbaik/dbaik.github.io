@@ -46,6 +46,7 @@ function parseCases() {
         const filePath = path.join(CONTENT_DIR, file);
         const fileContent = fs.readFileSync(filePath, 'utf8');
         const { data, content } = matter(fileContent);
+        if (data.portfolio_visible !== true) return;
         const sections = parseMarkdownSections(content);
 
         const brand = data.brand || data.client_name || data.client || '';
