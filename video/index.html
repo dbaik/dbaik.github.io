@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dmitry Bashkatov | AI Video &amp; Animation Director</title>
+  <meta name="description" content="AI video ads, cinematic product films and monthly social content by independent director Dmitry Bashkatov.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Sofia+Sans+Extra+Condensed:wght@200;400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./src/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="mast wrap">
+    <a class="wordmark" href="#hero">Dmitry Bashkatov</a>
+    <nav aria-label="Main navigation">
+      <a href="#work">Work</a>
+      <a href="#craft">Process</a>
+      <a href="#services">Services</a>
+    </nav>
+    <a class="text-link mast-contact" href="#contact">Discuss a project</a>
+  </header>
+  <main id="main">
+    <section class="hero wrap" id="hero" aria-labelledby="hero-title">
+      <div class="screening-ledge">
+        <h1 id="hero-title">AI video for brands.</h1>
+        <div class="hero-intro">
+          <p>Product films and social creative variations, ready to publish from one brief.</p>
+          <a class="button primary" href="#contact">Discuss a paid pilot</a>
+        </div>
+      </div>
+      <figure class="hero-film">
+        <div class="screening-video">
+        <video id="hero-video" controls playsinline preload="none" poster="%BASE_URL%assets/videos/showreel.jpg" aria-label="Advertising Has Changed showreel">
+          <source src="%BASE_URL%assets/videos/showreel.mp4" type="video/mp4">
+          <track kind="captions" srclang="en" label="English" src="%BASE_URL%assets/videos/showreel.en.vtt">
+          <a href="%BASE_URL%assets/videos/showreel.mp4">Open the showreel</a>
+        </video>
+          <button type="button" class="button reel-play" id="reel-play" hidden>Play showreel</button>
+        </div>
+        <figcaption class="film-caption"><span>Advertising Has Changed</span><span>Director’s showreel, 52 seconds</span></figcaption>
+      </figure>
+    </section>
+    <section class="wrap section" id="work" aria-labelledby="work-title">
+      <div class="section-head">
+        <h2 id="work-title">Selected work</h2>
+        <p>Two independent fashion concepts, made for vertical viewing.</p>
+      </div>
+      <div id="films-sequence" class="films">
+        <article class="film" id="velora">
+          <video controls playsinline preload="none" poster="%BASE_URL%assets/videos/velora.jpg" aria-label="VELORA fashion film">
+            <source src="%BASE_URL%assets/videos/velora.mp4" type="video/mp4">
+            <a href="%BASE_URL%assets/videos/velora.mp4">Open VELORA</a>
+          </video>
+          <div class="film-details">
+            <h3>VELORA</h3>
+            <p>A luxury fashion concept. Close-ups of fabric and a silver cuff give way to a full silhouette.</p>
+            <p class="role">Creative direction, AI visual production and CapCut edit.</p>
+            <a class="case-link" hidden href="#velora" data-case="velora">View project notes</a>
+          </div>
+        </article>
+        <article class="film" id="muse-line">
+          <video controls playsinline preload="none" poster="%BASE_URL%assets/videos/muse-line.jpg" aria-label="MUSE LINE fashion film">
+            <source src="%BASE_URL%assets/videos/muse-line.mp4" type="video/mp4">
+            <a href="%BASE_URL%assets/videos/muse-line.mp4">Open MUSE LINE</a>
+          </video>
+          <div class="film-details">
+            <h3>MUSE LINE</h3>
+            <p>A loop-ready fashion lookbook. One model, changing outfits, one consistent visual style.</p>
+            <p class="role">Visual direction, character continuity and editing.</p>
+            <a class="case-link" hidden href="#muse-line" data-case="muse-line">View project notes</a>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section id="services" class="service-section section">
+      <div class="wrap service-layout">
+        <h2>What I make</h2>
+        <div class="service-list">
+          <details open><summary>Product video ads</summary><p>A finished commercial built from your product photos, with variations for testing.</p></details>
+          <details><summary>Monthly social content</summary><p>Reels, TikToks, YouTube Shorts, static posts and carousels in one consistent visual style.</p></details>
+          <details><summary>Interior and architectural films</summary><p>Turn existing renders into short presentations that show how a space feels.</p></details>
+        </div>
+      </div>
+    </section>
+    <section class="wrap section process" id="craft" aria-labelledby="process-title">
+      <div class="section-head"><h2 id="process-title">From brief to final cut</h2><p>One creative lead from concept to delivery.</p></div>
+      <ol class="process-list">
+        <li><h3>Brief and references</h3><p>Agree on the product, audience and where the video will run.</p></li>
+        <li><h3>Visual direction</h3><p>Set the look, story, deliverables and scope before production.</p></li>
+        <li><h3>Production and edit</h3><p>Build the shots, finish the edit and deliver the agreed formats.</p></li>
+      </ol>
+    </section>
+    <section id="contact" class="section contact-section">
+      <div class="wrap contact-layout">
+        <div id="director">
+          <h2>Start with one film.</h2>
+          <p>Tell me what you’re launching. We can handle the brief and feedback in writing.</p>
+          <p><a href="mailto:dbashkatoff@gmail.com">dbashkatoff@gmail.com</a></p>
+          <p><a href="https://www.upwork.com/freelancers/~013ecb4db117c28869">View my Upwork profile</a></p>
+        </div>
+        <form id="contact-form" class="brief" action="mailto:dbashkatoff@gmail.com" method="post" enctype="text/plain">
+          <div><label for="contact-brand">Brand or website</label><input id="contact-brand" name="brand" autocomplete="organization"></div>
+          <div><label for="contact-scope">What do you need?</label><input id="contact-scope" name="scope"></div>
+          <div><label for="contact-timeline">Project timeline</label><input id="contact-timeline" name="timeline"></div>
+          <div><label for="contact-handle">Email, Telegram or WhatsApp</label><input id="contact-handle" name="reply" required></div>
+          <button type="submit" class="button primary">Open email draft</button>
+          <p class="form-help">Opens your email app. Nothing is sent until you send it.</p>
+          <p id="contact-success" class="form-help" role="status" hidden></p>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap foot"><span>Dmitry Bashkatov, independent video director</span><a href="#hero">Back to top</a></footer>
+  <dialog id="case-drawer" aria-labelledby="drawer-title">
+    <div class="dialog-body">
+      <div class="dialog-head"><h2 id="drawer-title">Project notes</h2><form method="dialog"><button class="button" id="close-drawer">Close</button></form></div>
+      <p class="role" id="drawer-type"></p>
+      <p class="role" id="drawer-status"></p>
+      <div id="drawer-sections"></div>
+      <a href="#contact" id="drawer-contact" class="button primary">Discuss a project</a>
+    </div>
+  </dialog>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

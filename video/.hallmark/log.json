@@ -1,0 +1,28 @@
+[
+ {
+  "mode": "redesign",
+  "depth": "full",
+  "scope": "site",
+  "shape": "Narrative Workflow",
+  "theme": "darkroom",
+  "axes": "dark/display-condensed/chromatic-amber",
+  "hero": "Ledge",
+  "nav": "Quiet mast",
+  "footer": "Letter close",
+  "imagery": "Original films and extracted stills",
+  "photos": [],
+  "entry": "Advertising Has Changed",
+  "fingerprint": "site-cv-darkroom-2026-12-09",
+  "sections": [
+   "Showreel",
+   "Selected work",
+   "Services",
+   "Process",
+   "Contact"
+  ],
+  "signature": "Director’s reel at full measure",
+  "waived": [],
+  "prompt": "Redesign the existing director portfolio with real videos and verified Upwork positioning.",
+  "date": "2026-12-09"
+ }
+]

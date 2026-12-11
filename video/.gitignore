@@ -1,0 +1,33 @@
+
+# secrets and local data
+.env
+.env.*
+!.env.example
+*.sqlite3
+*.db
+.chrome-cdp-*/
+.playwright-cli/
+# deps and builds
+node_modules/
+.venv/
+__pycache__/
+.next/
+dist/
+build/
+out/
+.DS_Store
+# media (kept outside git)
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.mp4
+*.mov
+*.webm
+*.wav
+*.mp3
+*.m4a
+*.aac
+*.ogg
+*.glb
