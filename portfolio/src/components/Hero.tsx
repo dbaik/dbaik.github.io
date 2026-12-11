@@ -199,7 +199,7 @@ export default function Hero() {
               {isDesktop ? (
                 <div className="absolute inset-0 flex items-center justify-center">
                   <AsciiArtCanvas
-                    src="/hero-portrait.svg"
+                    src={`${import.meta.env.BASE_URL}hero-portrait.svg`}
                     label="ASCII portrait of Dmitry Bashkatov"
                     followRootRef={heroRef}
                   />

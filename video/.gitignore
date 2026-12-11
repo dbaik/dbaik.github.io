@@ -31,3 +31,7 @@ out/
 *.aac
 *.ogg
 *.glb
+
+# published media for the video site
+!public/assets/videos/*.mp4
+!public/assets/videos/*.jpg

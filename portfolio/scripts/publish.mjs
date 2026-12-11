@@ -6,7 +6,9 @@ import { spawnSync } from 'child_process';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const portfolioRoot = path.resolve(__dirname, '..');
-const siteRoot = path.resolve(portfolioRoot, '..');
+const repoRoot = path.resolve(portfolioRoot, '..');
+// The developer portfolio is served at /dev; the repo root belongs to the video site.
+const siteRoot = path.join(repoRoot, 'dev');
 const distDir = path.join(portfolioRoot, 'dist');
 
 function run(command, args, cwd) {
@@ -32,7 +34,7 @@ if (!fs.existsSync(distIndex) || !fs.existsSync(distAssets)) {
   process.exit(1);
 }
 
-console.log('Publishing to site root (index.html + assets only)...');
+console.log('Publishing to dev/ (index.html + assets only)...');
 run('rsync', ['-a', '--delete', `${distAssets}/`, path.join(siteRoot, 'assets/')], portfolioRoot);
 copyFile(distIndex, path.join(siteRoot, 'index.html'));
 
@@ -42,8 +44,6 @@ for (const fileName of [
   'apple-touch-icon.png',
   'hero-portrait.svg',
   'llms.txt',
-  'robots.txt',
-  'CNAME',
 ]) {
   const from = path.join(distDir, fileName);
   if (fs.existsSync(from)) {

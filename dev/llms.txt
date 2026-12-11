@@ -5,7 +5,7 @@
 ## Overview
 - Name: Dmitry Bashkatov
 - Title: Senior WordPress & Shopify Developer
-- Website: [https://dbaik.github.io](https://dbaik.github.io)
+- Website: [https://dbaik.cyou/dev/](https://dbaik.cyou/dev/)
 - Email: [dbashkatoff@gmail.com](mailto:dbashkatoff@gmail.com)
 - LinkedIn: [linkedin.com/in/dbashkatoff](https://www.linkedin.com/in/dbashkatoff/)
 - GitHub: [github.com/dbaik](https://github.com/dbaik)
@@ -36,9 +36,9 @@
 - [11-nil](https://11-nil.com): Shopify Liquid store with product variant merchandising and responsive design.
 
 ## Site Map
-- [Home / Offer](https://dbaik.github.io/#hero): Positioning and primary CTA
-- [Work](https://dbaik.github.io/#featured-work): Selected case studies
-- [Services](https://dbaik.github.io/#services): WordPress, Shopify, and frontend offers
-- [Why Me](https://dbaik.github.io/#why-me): Delivery approach
-- [Experience](https://dbaik.github.io/#experience): Career timeline
-- [Contact](https://dbaik.github.io/#contact): Project inquiry form
+- [Home / Offer](https://dbaik.cyou/dev/#hero): Positioning and primary CTA
+- [Work](https://dbaik.cyou/dev/#featured-work): Selected case studies
+- [Services](https://dbaik.cyou/dev/#services): WordPress, Shopify, and frontend offers
+- [Why Me](https://dbaik.cyou/dev/#why-me): Delivery approach
+- [Experience](https://dbaik.cyou/dev/#experience): Career timeline
+- [Contact](https://dbaik.cyou/dev/#contact): Project inquiry form
