@@ -8,6 +8,7 @@
 /* Hallmark · dropped drawer-brand, drawer-cover, drawer-creative-title, drawer-tags, craft-visual, craft-left, craft-right · films and their credits are on the page rather than repeated in overlays. */
 @import url("./tokens.css");
 @import url("./base.css");
+@import url("./motion.css");
 
 :root {
   --content-width: 76rem;

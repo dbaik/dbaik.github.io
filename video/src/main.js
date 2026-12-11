@@ -1,3 +1,5 @@
+import './motion.js';
+
 const dialog = document.getElementById('case-drawer');
 const films = [...document.querySelectorAll('video')];
 document.addEventListener('play', event => {

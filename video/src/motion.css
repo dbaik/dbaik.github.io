@@ -1,0 +1,134 @@
+/* Motion · Darkroom.
+ * Focal moment: the hero "develops" like a print under amber safelight.
+ * Supporting: films and process steps develop as they reach the viewport.
+ * Every pre-state lives behind `.motion` (set only without reduced motion),
+ * so content stays visible if scripts or animations never run. */
+
+:root {
+  --develop-dur: 1500ms;
+  --safelight: sepia(0.85) saturate(1.6) hue-rotate(-12deg) brightness(0.32) contrast(1.35);
+  --safelight-late: sepia(0.7) saturate(1.45) hue-rotate(-12deg) brightness(0.62) contrast(1.2);
+}
+
+/* Lenis smooth scroll */
+html.lenis, html.lenis body { height: auto; }
+.lenis.lenis-smooth { scroll-behavior: auto !important; }
+.lenis.lenis-stopped { overflow: clip; }
+.lenis [data-lenis-prevent] { overscroll-behavior: contain; }
+
+/* Focal: hero develops */
+/* The frame is exposed top to bottom under amber, then the image clears to true color. */
+@keyframes develop-print {
+  0% {
+    filter: var(--safelight);
+    clip-path: inset(0 0 100% 0);
+    animation-timing-function: var(--ease-out);
+  }
+  38% {
+    filter: var(--safelight-late);
+    clip-path: inset(0 0 0 0);
+    animation-timing-function: var(--ease-in-out);
+  }
+  100% { filter: none; clip-path: inset(0 0 0 0); }
+}
+@keyframes rise-from-mask {
+  from { clip-path: inset(0 0 100% 0); transform: translateY(0.35em); }
+  to { clip-path: inset(0 0 -0.2em 0); transform: none; }
+}
+@keyframes settle-in {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: none; }
+}
+
+.motion .hero h1 {
+  animation: rise-from-mask 900ms var(--ease-out) 80ms both;
+}
+.motion .hero-intro,
+.motion .film-caption {
+  animation: settle-in 600ms var(--ease-out) both;
+}
+.motion .hero-intro { animation-delay: 420ms; }
+.motion .film-caption { animation-delay: 900ms; }
+.motion .hero-film .screening-video {
+  animation: develop-print var(--develop-dur) linear 240ms both;
+}
+
+/* Supporting: develop on arrival */
+.motion-develop [data-develop] video {
+  transition:
+    filter 1000ms var(--ease-out),
+    clip-path 800ms var(--ease-out);
+}
+.motion-develop [data-develop]:not(.is-developed) video {
+  filter: var(--safelight);
+  clip-path: inset(0 0 100% 0);
+}
+.motion-develop [data-develop] .film-details,
+.motion-develop .process-list[data-develop] li {
+  transition:
+    opacity 600ms var(--ease-out),
+    transform 600ms var(--ease-out);
+}
+.motion-develop [data-develop]:not(.is-developed) .film-details,
+.motion-develop .process-list[data-develop]:not(.is-developed) li {
+  opacity: 0;
+  transform: translateY(14px);
+}
+.motion-develop [data-develop] .film-details { transition-delay: 260ms; }
+.motion-develop .film + .film[data-develop] video { transition-delay: 140ms; }
+.motion-develop .film + .film[data-develop] .film-details { transition-delay: 400ms; }
+.motion-develop .process-list[data-develop] li:nth-child(2) { transition-delay: 110ms; }
+.motion-develop .process-list[data-develop] li:nth-child(3) { transition-delay: 220ms; }
+
+/* Feedback: services open smoothly, with a drawn marker */
+.service-list summary {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-md);
+  min-height: 44px;
+  transition: color var(--dur-short) var(--ease-out);
+}
+.service-list summary::-webkit-details-marker { display: none; }
+.service-list summary::after {
+  content: "";
+  flex: none;
+  width: 14px;
+  height: 14px;
+  background:
+    linear-gradient(currentColor, currentColor) center / 100% 1px no-repeat,
+    linear-gradient(currentColor, currentColor) center / 1px 100% no-repeat;
+  transition: transform var(--dur-long) var(--ease-out);
+}
+.service-list details[open] summary::after { transform: rotate(45deg); }
+@supports (interpolate-size: allow-keywords) {
+  .service-list details { interpolate-size: allow-keywords; }
+  .service-list details::details-content {
+    block-size: 0;
+    overflow: clip;
+    transition:
+      block-size var(--dur-long) var(--ease-out),
+      content-visibility var(--dur-long) allow-discrete;
+  }
+  .service-list details[open]::details-content { block-size: auto; }
+}
+
+/* Feedback: links and buttons */
+.mast nav a, .button, .text-link, .case-link {
+  transition:
+    color var(--dur-short) var(--ease-out),
+    background-color var(--dur-short) var(--ease-out),
+    border-color var(--dur-short) var(--ease-out),
+    text-decoration-color var(--dur-short) var(--ease-out),
+    transform var(--dur-micro) var(--ease-out);
+}
+
+/* Drawer opens like a sheet sliding off the light table */
+dialog[open] { animation: settle-in var(--dur-long) var(--ease-out); }
+dialog[open]::backdrop { animation: backdrop-in var(--dur-long) var(--ease-out); }
+@keyframes backdrop-in { from { opacity: 0; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .service-list summary::after { transition: none; }
+}

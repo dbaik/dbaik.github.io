@@ -9,6 +9,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Sofia+Sans+Extra+Condensed:wght@200;400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./src/style.css">
+  <script>if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('motion');</script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -32,7 +33,7 @@
       </div>
       <figure class="hero-film">
         <div class="screening-video">
-        <video id="hero-video" controls playsinline preload="none" poster="%BASE_URL%assets/videos/showreel.jpg" aria-label="Advertising Has Changed showreel">
+        <video id="hero-video" controls playsinline preload="metadata" poster="%BASE_URL%assets/videos/showreel.jpg" aria-label="Advertising Has Changed showreel">
           <source src="%BASE_URL%assets/videos/showreel.mp4" type="video/mp4">
           <track kind="captions" srclang="en" label="English" src="%BASE_URL%assets/videos/showreel.en.vtt">
           <a href="%BASE_URL%assets/videos/showreel.mp4">Open the showreel</a>
@@ -48,8 +49,8 @@
         <p>Two independent fashion concepts, made for vertical viewing.</p>
       </div>
       <div id="films-sequence" class="films">
-        <article class="film" id="velora">
-          <video controls playsinline preload="none" poster="%BASE_URL%assets/videos/velora.jpg" aria-label="VELORA fashion film">
+        <article class="film" id="velora" data-develop>
+          <video controls playsinline preload="metadata" poster="%BASE_URL%assets/videos/velora.jpg" aria-label="VELORA fashion film">
             <source src="%BASE_URL%assets/videos/velora.mp4" type="video/mp4">
             <a href="%BASE_URL%assets/videos/velora.mp4">Open VELORA</a>
           </video>
@@ -60,8 +61,8 @@
             <a class="case-link" hidden href="#velora" data-case="velora">View project notes</a>
           </div>
         </article>
-        <article class="film" id="muse-line">
-          <video controls playsinline preload="none" poster="%BASE_URL%assets/videos/muse-line.jpg" aria-label="MUSE LINE fashion film">
+        <article class="film" id="muse-line" data-develop>
+          <video controls playsinline preload="metadata" poster="%BASE_URL%assets/videos/muse-line.jpg" aria-label="MUSE LINE fashion film">
             <source src="%BASE_URL%assets/videos/muse-line.mp4" type="video/mp4">
             <a href="%BASE_URL%assets/videos/muse-line.mp4">Open MUSE LINE</a>
           </video>
@@ -86,7 +87,7 @@
     </section>
     <section class="wrap section process" id="craft" aria-labelledby="process-title">
       <div class="section-head"><h2 id="process-title">From brief to final cut</h2><p>One creative lead from concept to delivery.</p></div>
-      <ol class="process-list">
+      <ol class="process-list" data-develop>
         <li><h3>Brief and references</h3><p>Agree on the product, audience and where the video will run.</p></li>
         <li><h3>Visual direction</h3><p>Set the look, story, deliverables and scope before production.</p></li>
         <li><h3>Production and edit</h3><p>Build the shots, finish the edit and deliver the agreed formats.</p></li>
@@ -112,8 +113,8 @@
       </div>
     </section>
   </main>
-  <footer class="wrap foot"><span>Dmitry Bashkatov, independent video director</span><a href="#hero">Back to top</a></footer>
-  <dialog id="case-drawer" aria-labelledby="drawer-title">
+  <footer class="wrap foot"><span>Dmitry Bashkatov, independent video director</span><a href="./dev/">Web development work</a><a href="#hero">Back to top</a></footer>
+  <dialog id="case-drawer" aria-labelledby="drawer-title" data-lenis-prevent>
     <div class="dialog-body">
       <div class="dialog-head"><h2 id="drawer-title">Project notes</h2><form method="dialog"><button class="button" id="close-drawer">Close</button></form></div>
       <p class="role" id="drawer-type"></p>
