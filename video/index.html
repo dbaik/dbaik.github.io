@@ -151,14 +151,17 @@
           <p><a href="mailto:dbashkatoff@gmail.com">dbashkatoff@gmail.com</a></p>
           <p><a href="https://www.upwork.com/freelancers/~013ecb4db117c28869">View my Upwork profile</a></p>
         </div>
-        <form id="contact-form" class="brief" action="mailto:dbashkatoff@gmail.com" method="post" enctype="text/plain">
-          <div><label for="contact-brand">Brand or website</label><input id="contact-brand" name="brand" autocomplete="organization"></div>
-          <div><label for="contact-scope">What do you need?</label><input id="contact-scope" name="scope"></div>
-          <div><label for="contact-timeline">Project timeline</label><input id="contact-timeline" name="timeline"></div>
-          <div><label for="contact-handle">Email, Telegram or WhatsApp</label><input id="contact-handle" name="reply" required></div>
-          <button type="submit" class="button primary">Open email draft</button>
-          <p class="form-help">Opens your email app. Nothing is sent until you send it.</p>
-          <p id="contact-success" class="form-help" role="status" hidden></p>
+        <form id="contact-form" class="brief" action="https://formspree.io/f/xaeywwjb" method="post">
+          <input type="hidden" name="subject" value="Video project inquiry">
+          <input type="hidden" name="project_type" value="AI video production">
+          <input type="hidden" name="source" value="dbaik.cyou video portfolio">
+          <div><label for="contact-name">Your name</label><input id="contact-name" name="name" autocomplete="name" required></div>
+          <div><label for="contact-email">Email for my reply</label><input id="contact-email" name="email" type="email" autocomplete="email" required></div>
+          <div><label for="contact-brand">Brand or website (optional)</label><input id="contact-brand" name="brand" autocomplete="organization"></div>
+          <div><label for="contact-timeline">Project timeline (optional)</label><input id="contact-timeline" name="timeline"></div>
+          <div class="brief-message"><label for="contact-message">What do you need?</label><textarea id="contact-message" name="message" rows="3" required></textarea></div>
+          <button type="submit" class="button primary">Send project details</button>
+          <p id="contact-status" class="form-help" role="status" aria-live="polite"></p>
         </form>
       </div>
     </section>

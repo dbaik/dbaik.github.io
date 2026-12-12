@@ -75,9 +75,11 @@ button, input { font: inherit; }
 .contact-layout { align-items: start; }
 .contact-layout p { margin-top: .75rem; }
 .brief { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .9rem 1.15rem; }
+.brief-message { grid-column: 1 / -1; }
+.brief textarea { font: inherit; resize: vertical; }
 .brief label { display: block; padding-block-end: .3rem; font-size: .9rem; }
-.brief input { width: 100%; min-height: 48px; color: var(--color-ink); background: var(--color-paper); border: 1px solid var(--color-muted); padding: .5rem .65rem; border-radius: 0; }
-.brief input:hover { border-color: var(--color-muted); }
+.brief input, .brief textarea { width: 100%; min-height: 48px; color: var(--color-ink); background: var(--color-paper); border: 1px solid var(--color-muted); padding: .5rem .65rem; border-radius: 0; }
+.brief input:hover, .brief textarea:hover { border-color: var(--color-muted); }
 .brief .button { justify-self: start; }
 .brief .form-help { grid-column: 1 / -1; margin: 0; font-size: .9rem; }
 .foot { padding-block: 1.2rem; display: flex; flex-wrap: wrap; justify-content: space-between; gap: var(--space-md); color: var(--color-muted); }

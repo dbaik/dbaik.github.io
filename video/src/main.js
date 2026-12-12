@@ -1,4 +1,5 @@
 import './motion.js';
+import { wireContactForm } from './contact.js';
 
 const dialog = document.getElementById('case-drawer');
 const films = [...document.querySelectorAll('video')];
@@ -66,13 +67,4 @@ dialog.addEventListener('click', event => {
   if (event.target === dialog) dialog.close();
 });
 
-document.getElementById('contact-form').addEventListener('submit', event => {
-  event.preventDefault();
-  const data = new FormData(event.currentTarget);
-  const fields = [['Brand or website', 'brand'], ['What do you need?', 'scope'], ['Timeline', 'timeline'], ['Reply to', 'reply']];
-  const body = fields.map(([label, key]) => `${label}: ${data.get(key) || ''}`).join('\n');
-  const status = document.getElementById('contact-success');
-  status.textContent = 'If your email app did not open, use the direct email address on this page.';
-  status.hidden = false;
-  window.location.href = `mailto:dbashkatoff@gmail.com?subject=${encodeURIComponent('Video project inquiry')}&body=${encodeURIComponent(body)}`;
-});
+wireContactForm(document.getElementById('contact-form'));
