@@ -105,3 +105,10 @@ dialog::backdrop { background: var(--scrim); }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; scroll-behavior: auto !important; transition-duration: 0s !important; }
 }
+
+.watch-page { max-width: 46rem; display: grid; gap: 1.5rem; padding-block: clamp(2rem, 5vw, 4rem); justify-items: start; }
+.watch-page h1 { font-size: clamp(2.8rem, 7vw, 5.2rem); }
+.watch-page h2 { font-size: clamp(2.1rem, 5vw, 3.2rem); margin-bottom: .45rem; }
+.watch-page figure { width: 100%; }
+.watch-page video { width: min(100%, 22rem); aspect-ratio: 9 / 16; max-height: 65svh; object-fit: contain; background: var(--film-black); }
+.watch-page figcaption { margin-top: .55rem; }
