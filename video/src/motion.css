@@ -132,3 +132,18 @@ dialog[open]::backdrop { animation: backdrop-in var(--dur-long) var(--ease-out);
 @media (prefers-reduced-motion: reduce) {
   .service-list summary::after { transition: none; }
 }
+
+/* On touch screens, show the first screen immediately and keep the reveal composited. */
+@media (pointer: coarse) {
+  .motion .hero h1, .motion .hero-intro, .motion .film-caption,
+  .motion .hero-film .screening-video { animation: none; }
+  .motion-develop [data-develop] video {
+    transition: opacity 450ms var(--ease-out), transform 450ms var(--ease-out);
+  }
+  .motion-develop [data-develop]:not(.is-developed) video {
+    filter: none;
+    clip-path: none;
+    opacity: .75;
+    transform: translateY(6px);
+  }
+}

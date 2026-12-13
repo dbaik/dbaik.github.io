@@ -5,7 +5,7 @@ const root = document.documentElement;
 const motionAllowed = root.classList.contains('motion');
 
 let lenis = null;
-if (motionAllowed) {
+if (motionAllowed && matchMedia('(hover: hover) and (pointer: fine)').matches) {
   // Lenis manages the `lenis*` classes on <html>; styles hook onto those.
   lenis = new Lenis({ autoRaf: true, lerp: 0.09 });
 
