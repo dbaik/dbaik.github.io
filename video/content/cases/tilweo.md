@@ -7,7 +7,7 @@ status: spec
 status_label: Independent concept
 role: AI video creator and creative director
 cover_image: /assets/videos/tilweo.webp
-cover_video: /assets/videos/tilweo-v4.mp4
+cover_video: /assets/videos/tilweo-v4-1.mp4
 orientation: vertical
 order: 0
 portfolio_visible: true
