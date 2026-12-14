@@ -1,5 +1,35 @@
 [
   {
+    "title": "TILWEO",
+    "descriptive_title": "TILWEO: Skincare Product Ad",
+    "brand": "TILWEO",
+    "client_name": "TILWEO",
+    "project_type": "Skincare product ad",
+    "status": "spec",
+    "status_label": "Independent concept",
+    "role": "AI video creator and creative director",
+    "cover_image": "/assets/videos/tilweo.webp",
+    "cover_video": "/assets/videos/tilweo-v4.mp4",
+    "poster": "",
+    "orientation": "vertical",
+    "layout_variant": "portrait",
+    "accent_tone": "#FF5520",
+    "year": "2026",
+    "featured": true,
+    "order": 0,
+    "tags": [
+      "Beauty",
+      "Product ads",
+      "Motion graphics",
+      "Sound design"
+    ],
+    "sections": {
+      "concept": "An independent ad for a fictional hydrating serum, built from one AI-generated product image. The film opens with the ad and then shows how the shots, animation, type and sound came together.",
+      "my_role": "I developed the concept and shot plan, created and animated AI visuals, and handled the edit, motion graphics and sound design."
+    },
+    "slug": "tilweo"
+  },
+  {
     "title": "VELORA",
     "descriptive_title": "VELORA: AI Luxury Fashion Film",
     "brand": "VELORA",
